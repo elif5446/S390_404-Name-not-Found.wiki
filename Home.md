@@ -11,4 +11,5 @@ Welcome to the S390_404-Name-not-Found wiki!
 [[9. Refactoring Report]]<br>
 [[10. Quality Measurements]]<br>
 [[11. Professional ethics and accountability]]<br>
+[[12. Meeting Minutes]]<br>
 [[Appendix]]<br>
