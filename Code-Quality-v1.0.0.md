@@ -4,9 +4,6 @@
 **Commit:** `90ec92e036d07333b117972f6370938d6af247b1`
 **Generated (UTC):** `2026-02-09 01:14`
 
-## Quality Gate
-- Status: **ERROR**
-
 ## Software Metrics (Current Release)
 | Category | Metric | Value |
 |---|---|---:|
