@@ -1,6 +1,6 @@
 # Code Quality and Security Report – v1.0.0
 
-**Release tag:** `$VERSION`
+**Release tag:** `v1.0.0`
 **Commit:** `90ec92e036d07333b117972f6370938d6af247b1`
 **Generated (UTC):** `2026-02-09 01:14`
 
