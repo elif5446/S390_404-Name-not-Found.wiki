@@ -110,7 +110,7 @@ Comparing **v1.0.0** & **v2.0.0**
 | Bugs | 0 | 9 | 🔺 |
 | Code Smells | 7 | 302 | 🔺 |
 | Hotspots | 1 | 3 | 🔺 |
-| Coverage | 12.8% | 68.46% | 🔺 |
+| Coverage | 12.8% | 68.46% | 🟢 |
 
 ### Visual Trend
 ```mermaid
