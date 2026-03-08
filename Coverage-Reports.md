@@ -1,9 +1,9 @@
 # Code Coverage Report
-Last updated: `2026-03-08 16:11`
+Last updated: `2026-03-08 17:26`
 
 | File | % Stmts | % Branch | % Funcs | % Lines |
 | :--- | :--- | :--- | :--- | :--- |
-| **All files** | **69.19%** | **52.09%** | **67.67%** | **70.65%** |
+| **All files** | **68.46%** | **51.37%** | **66.54%** | **69.94%** |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/mock/mockCalendarData.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/utils/testDataGenerator.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/api/calendarApi.ts|91.46%|91.89%|100%|91.46% |
@@ -29,7 +29,8 @@ Last updated: `2026-03-08 16:11`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/SegmentedToggle.tsx|85.71%|68.18%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/StatusGradient.tsx|100%|50%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/TimeSelectorModal.tsx|94.8%|71.69%|90%|94.36% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UserProfileContent.tsx|37.5%|0%|0%|37.5% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UpcomingClassBanner.tsx|92.38%|64.28%|85%|93.13% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UserProfileContent.tsx|11.42%|0%|0%|11.42% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UserProfileHeader.tsx|50%|0%|0%|50% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UserProfilePopup.tsx|100%|66.66%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/campusLabels.tsx|50%|25%|57.14%|60.86% |
@@ -82,6 +83,6 @@ Last updated: `2026-03-08 16:11`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/utils/schedule.ts|53.7%|36.11%|60%|60.86% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/utils/searchbar.ts|90.74%|78.12%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/utils/time.ts|100%|100%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/utils/tokenStorage.ts|78.57%|75%|100%|79.62% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/utils/tokenStorage.ts|50.45%|41.66%|46.15%|53.39% |
 
 *Automatically generated from the latest tests on the `dev` branch.*
