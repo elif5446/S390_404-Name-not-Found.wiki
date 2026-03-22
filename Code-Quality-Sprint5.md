@@ -90,3 +90,21 @@
 |---|---|---|
 | Lines of Code (NCLOC) | 21833 | - |
 | Vulnerabilities | 0 | A |
+
+## Metrics Evolution
+Comparing **v2.0.0** & **v3.0.0**
+
+| Metric | Sprint3&4 | Sprint5 | Trend |
+|---|---|---|---|
+| Bugs | 9 | 0 | 🔻 |
+| Code Smells | 302 | 55 | 🔻
+| Hotspots | 3 | 3 | ➖ |
+| Coverage | 0.0% | 62.1% | ➖ |
+
+### Visual Trend
+```mermaid
+graph LR
+  B1(Bugs: 9) --> B2(Bugs: 0)
+  S1(Smells: 302) --> S2(Smells: 55)
+  H1(Hotspots: 3) --> H2(Hotspots: 3)
+```
