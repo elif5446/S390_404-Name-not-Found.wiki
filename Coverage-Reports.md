@@ -1,34 +1,34 @@
 # Code Coverage Report
-Last updated: `2026-03-21 15:49`
+Last updated: `2026-03-22 21:26`
 
 | File | % Stmts | % Branch | % Funcs | % Lines |
 | :--- | :--- | :--- | :--- | :--- |
-| **All files** | **67.31%** | **51.78%** | **65.43%** | **68.72%** |
+| **All files** | **67.81%** | **51.88%** | **66.66%** | **69.18%** |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/mock/mockCalendarData.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/utils/testDataGenerator.ts|100%|100%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/api/calendarApi.ts|91.46%|91.89%|100%|91.46% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/api/calendarApi.ts|90%|82.6%|100%|90% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/api/directions.ts|5.85%|1.73%|0%|6.01% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/api/shuttleEngine.ts|97.14%|76.74%|100%|100% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/api/shuttleEngine.ts|97.19%|76.74%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/api/shuttleSyncService.ts|98.07%|72.22%|100%|97.77% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/api/tester.ts|0%|0%|0%|0% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/AdditionalInfoPopup.tsx|100%|81.25%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/AdditionalInfoPopupContent.tsx|100%|84.21%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/AdditionalInfoPopupHeader.tsx|100%|78.94%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/CampusMap.tsx|75%|78.57%|68.83%|77% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/CollapsibleUserProfile.tsx|93.33%|46.87%|80%|93.33% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/CampusMap.tsx|78%|79.56%|74.66%|79.86% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/CollapsibleUserProfile.tsx|90.47%|50%|83.33%|90.47% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/DestinationPopup.tsx|94.44%|76.47%|77.77%|94.11% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/DestinationPopupContent.tsx|100%|71.11%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/DestinationPopupHeader.tsx|95.65%|93.33%|83.33%|95.65% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/DirectionsSearchPanel.tsx|0%|0%|0%|0% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/MapScheduleToggle.tsx|90.9%|51.16%|66.66%|90% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/MapScheduleToggle.tsx|93.75%|67.74%|100%|93.33% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/MetroIcon.tsx|0%|0%|0%|0% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/RightControlsPanel.tsx|83.33%|57.89%|33.33%|83.33% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/RoutePolyline.tsx|80.21%|66.48%|90%|81.14% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/RightControlsPanel.tsx|80%|52.94%|50%|85.71% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/RoutePolyline.tsx|81%|65.57%|90%|82.63% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/ScheduleSection.tsx|100%|70.27%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/ScheduleView.tsx|82.24%|54.44%|95%|87.62% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/SegmentedToggle.tsx|85.71%|68.18%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/StatusGradient.tsx|100%|50%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/TimeSelectorModal.tsx|94.8%|71.69%|90%|94.36% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/TimeSelectorModal.tsx|94.8%|70.58%|90%|94.36% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UpcomingClassBanner.tsx|92.38%|64.28%|85%|93.13% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UserProfileContent.tsx|76.19%|55.76%|61.53%|76.19% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UserProfileHeader.tsx|50%|0%|0%|50% |
@@ -45,7 +45,7 @@ Last updated: `2026-03-21 15:49`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/ui/BottomSheetDragHandle.tsx|100%|66.66%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/ui/PlatformIcon.tsx|100%|60%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/config/IP.ts|100%|100%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/context/DirectionsContext.tsx|97.97%|85.71%|95.45%|97.95% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/context/DirectionsContext.tsx|98.01%|85.71%|95.45%|98% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/data/BuildingLabels.ts|82.35%|66.66%|80%|82.35% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/data/indoorData.ts|0%|100%|0%|0% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/data/campus/LOY.geojson.ts|100%|100%|100%|100% |
@@ -53,9 +53,9 @@ Last updated: `2026-03-21 15:49`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/data/campus/campusConfig.ts|0%|100%|100%|0% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/data/metadata/LOY.BuildingMetadata.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/data/metadata/SGW.BuildingMetaData.ts|100%|100%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useBottomSheet.ts|54.41%|36.66%|52.94%|58.33% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useBottomSheet.ts|54.41%|36.66%|52.94%|56.91% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useBuildingData.ts|2.7%|0%|0%|2.85% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useBuildingEvents.ts|94.11%|85.71%|88.88%|97.82% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useBuildingEvents.ts|93.87%|85.71%|88.88%|97.77% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useDestinationData.ts|1.11%|0%|0%|1.21% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useGoogleCalendar.ts|79.16%|73.17%|69.23%|83.72% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useUserLocation.ts|98.21%|78.12%|100%|98.21% |
@@ -66,7 +66,7 @@ Last updated: `2026-03-21 15:49`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/Graph.ts|97.14%|76%|100%|96.87% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/IndoorLocationTracker.ts|64.7%|37.5%|71.42%|62.5% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/IndoorMapService.ts|38.57%|23.52%|40%|40.29% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/PathFinder.ts|96.42%|82.75%|100%|98.07% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/PathFinder.ts|98.18%|85.71%|100%|98.07% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/types/Building.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/types/FloorPlans.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/types/Navigation.ts|100%|100%|100%|100% |
