@@ -1,4 +1,4 @@
-# Code Quality Report - Sprint5
+# Code Quality Report - Sprint 5
 ---
 
 ## Reliability
@@ -94,12 +94,12 @@
 ## Metrics Evolution
 Comparing **v2.0.0** & **v3.0.0**
 
-| Metric | Sprint3&4 | Sprint5 | Trend |
+| Metric | Sprint 3 & 4 | Sprint 5 | Trend |
 |---|---|---|---|
 | Bugs | 9 | 0 | 🔻 |
 | Code Smells | 302 | 55 | 🔻
 | Hotspots | 3 | 3 | ➖ |
-| Coverage | 0.0% | 62.1% | ➖ |
+| Coverage | 0.0% | 62.1% | 🟢 |
 
 ### Visual Trend
 ```mermaid
