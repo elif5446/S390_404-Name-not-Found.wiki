@@ -1,4 +1,4 @@
-# Code Quality Report - v1.0.0
+# Code Quality Report - Sprint 1 & 2
 ---
 
 ## Reliability
