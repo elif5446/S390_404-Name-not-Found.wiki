@@ -1,4 +1,4 @@
-# Code Quality Report - v2.0.0
+# Code Quality Report - Sprint3&4
 ---
 
 ## Reliability
@@ -105,7 +105,7 @@
 ## Metrics Evolution
 Comparing **v1.0.0** & **v2.0.0**
 
-| Metric | v1.0.0 | v2.0.0 | Trend |
+| Metric | Sprint1&2 | Sprint3&4 | Trend |
 |---|---|---|---|
 | Bugs | 0 | 9 | 🔺 |
 | Code Smells | 7 | 302 | 🔺 |
