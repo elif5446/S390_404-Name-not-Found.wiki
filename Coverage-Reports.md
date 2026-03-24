@@ -1,9 +1,9 @@
 # Code Coverage Report
-Last updated: `2026-03-24 18:48`
+Last updated: `2026-03-24 19:19`
 
 | File | % Stmts | % Branch | % Funcs | % Lines |
 | :--- | :--- | :--- | :--- | :--- |
-| **All files** | **70.74%** | **54.1%** | **70.92%** | **72.12%** |
+| **All files** | **71.6%** | **54.57%** | **71.89%** | **72.97%** |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/mock/mockCalendarData.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/utils/testDataGenerator.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/api/calendarApi.ts|90%|82.6%|100%|90% |
@@ -65,8 +65,8 @@ Last updated: `2026-03-24 18:48`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/data/VLBuilding.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/data/navConfigRegistry.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/Graph.ts|97.14%|76%|100%|96.87% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/IndoorLocationTracker.ts|64.7%|37.5%|71.42%|62.5% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/IndoorMapService.ts|38.57%|25%|40%|40.29% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/IndoorLocationTracker.ts|82.35%|50%|85.71%|81.25% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/IndoorMapService.ts|71.42%|56.25%|73.33%|71.64% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/services/PathFinder.ts|98.18%|85.71%|100%|98.07% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/types/Building.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/types/FloorPlans.ts|100%|100%|100%|100% |
