@@ -1,9 +1,11 @@
 # Code Coverage Report
-Last updated: `2026-03-29 19:46`
+Last updated: `2026-03-29 21:59`
 
 | File | % Stmts | % Branch | % Funcs | % Lines |
 | :--- | :--- | :--- | :--- | :--- |
-| **All files** | **76.49%** | **63.4%** | **77.7%** | **78.17%** |
+| **All files** | **76.96%** | **63.85%** | **77.83%** | **78.7%** |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/Auth/AuthFlow.ts|100%|100%|100%|100% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/Auth/GoogleCalendarAuthFlow.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/mock/mockCalendarData.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/utils/strategyTestHelper.ts|84.21%|0%|75%|88.88% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/utils/testDataGenerator.ts|100%|100%|100%|100% |
@@ -21,6 +23,7 @@ Last updated: `2026-03-29 19:46`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/DestinationPopupContent.tsx|100%|71.11%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/DestinationPopupHeader.tsx|95.83%|78.78%|83.33%|95.83% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/DirectionsSearchPanel.tsx|85%|73.33%|82.35%|84.48% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/GoogleCalendarAuth.tsx|80%|50%|66.66%|82.85% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/MapScheduleToggle.tsx|95.45%|68.96%|100%|95.23% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/MetroIcon.tsx|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/RightControlsPanel.tsx|84.21%|65.62%|50%|88.88% |
@@ -65,7 +68,7 @@ Last updated: `2026-03-29 19:46`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useBuildingData.ts|48.64%|20%|50%|48.57% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useBuildingEvents.ts|93.87%|85.71%|88.88%|97.77% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useDestinationData.ts|42.57%|27.55%|40.9%|44.08% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useGoogleCalendar.ts|79.16%|73.17%|69.23%|83.72% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useGoogleCalendar.ts|80%|73.17%|69.23%|85.71% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/hooks/useUserLocation.ts|98.21%|78.12%|100%|98.21% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/data/HallBuilding.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/indoors/data/MBBuilding.ts|100%|100%|100%|100% |
@@ -91,7 +94,6 @@ Last updated: `2026-03-29 19:46`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/outdoorDirections/transitStrategy.ts|100%|92.85%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/outdoorDirections/travelModeStrategyFactory.ts|33.33%|0%|0%|40% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/outdoorDirections/walkingStrategy.ts|100%|100%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/screens/GoogleCalendarAuth.tsx|60.37%|38.63%|75%|60% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/utils/geo.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/utils/geometry.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/utils/openSystemSettings.ts|28%|30%|66.66%|28% |
