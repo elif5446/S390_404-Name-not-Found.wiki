@@ -1,9 +1,9 @@
 # Code Coverage Report
-Last updated: `2026-03-31 20:13`
+Last updated: `2026-03-31 20:18`
 
 | File | % Stmts | % Branch | % Funcs | % Lines |
 | :--- | :--- | :--- | :--- | :--- |
-| **All files** | **83.32%** | **74.52%** | **81.08%** | **84.2%** |
+| **All files** | **83.74%** | **75.02%** | **80.98%** | **84.86%** |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/Auth/AuthFlow.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/Auth/GoogleCalendarAuthFlow.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/mock/mockCalendarData.ts|100%|100%|100%|100% |
@@ -48,12 +48,12 @@ Last updated: `2026-03-31 20:13`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorDirectionsPopup.tsx|79.48%|78.57%|53.84%|77.14% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorMap.tsx|100%|92.3%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorMapHeader.tsx|100%|100%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorMapOverlay.tsx|59.65%|45.24%|64.44%|60.39% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorMapOverlay.tsx|59.19%|45.05%|65.71%|60.54% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorPointMarker.tsx|100%|100%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorRoomLabels.tsx|62.5%|58.03%|100%|62.5% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorRouteOverlay.tsx|100%|100%|100%|100% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorRoomLabels.tsx|90.69%|77.77%|100%|100% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorRouteOverlay.tsx|45%|50%|80%|38.88% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorTopPanel.tsx|100%|97.05%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/POIBadge.tsx|87.09%|72.18%|66.66%|89.65% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/POIBadge.tsx|93.1%|70.75%|81.81%|96.34% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/POIFilterPanel.tsx|91.04%|84.48%|93.33%|90.76% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/PulsingUserMarker.tsx|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/styles/IndoorTopPanel.styles.ts|100%|100%|100%|100% |
