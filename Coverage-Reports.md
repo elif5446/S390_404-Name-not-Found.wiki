@@ -1,9 +1,9 @@
 # Code Coverage Report
-Last updated: `2026-04-04 03:29`
+Last updated: `2026-04-04 03:30`
 
 | File | % Stmts | % Branch | % Funcs | % Lines |
 | :--- | :--- | :--- | :--- | :--- |
-| **All files** | **94.18%** | **86.55%** | **92.52%** | **94.64%** |
+| **All files** | **94.66%** | **87.65%** | **93.82%** | **95.13%** |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/Auth/AuthFlow.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/Auth/GoogleCalendarAuthFlow.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/mock/mockCalendarData.ts|100%|100%|100%|100% |
@@ -45,7 +45,7 @@ Last updated: `2026-04-04 03:29`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/campusLabels.tsx|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/polygons.tsx|85.71%|50%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/DestinationMarker.tsx|100%|100%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorDirectionsPopup.tsx|69.56%|55.72%|47.82%|67.74% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorDirectionsPopup.tsx|100%|82.02%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorMap.tsx|100%|92.3%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorMapHeader.tsx|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/indoor/IndoorMapOverlay.tsx|97.67%|88.32%|96.22%|98.63% |
