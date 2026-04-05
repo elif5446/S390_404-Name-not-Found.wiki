@@ -14,33 +14,12 @@
 ### Code Smell Details
 | Severity | Message | File |
 |---|---|---|
-| MAJOR | Remove this commented out code. | frontend/conuwalks/app/(dev)/login.tsx |
-| MINOR | Unexpected negated condition. | frontend/conuwalks/jest.setup.tsx |
-| MINOR | Prefer `globalThis` over `global`. | frontend/conuwalks/src/_tests_/unit/CampusMap.test.tsx |
-| MINOR | Prefer `globalThis` over `global`. | frontend/conuwalks/src/_tests_/utils/tokenStorage.test.ts |
-| MINOR | Prefer `globalThis` over `global`. | frontend/conuwalks/src/_tests_/utils/tokenStorage.test.ts |
-| MINOR | This pattern can be replaced with '&nbsp;'. | frontend/conuwalks/src/api/shuttleSyncService.ts |
-| MAJOR | Extract this nested ternary operation into an independent statement. | frontend/conuwalks/src/components/MapScheduleToggle.tsx |
-| MAJOR | Extract this nested ternary operation into an independent statement. | frontend/conuwalks/src/components/MapScheduleToggle.tsx |
-| MINOR | This assertion is unnecessary since it does not change the type of the expression. | frontend/conuwalks/src/components/ScheduleView.tsx |
-| MAJOR | Provide multiple methods instead of using "preference" to determine which action to take. | frontend/conuwalks/src/components/UserProfileContent.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MINOR | useState call is not destructured into value + setter pair | frontend/conuwalks/src/context/DirectionsContext.tsx |
-| MAJOR | Remove this commented out code. | frontend/conuwalks/src/hooks/useBuildingEvents.ts |
-| MAJOR | Member 'locationTracker' is never reassigned; mark it as `readonly`. | frontend/conuwalks/src/indoors/services/IndoorMapService.ts |
-| MINOR | Prefer `String#replaceAll()` over `String#replace()`. | frontend/conuwalks/src/indoors/services/IndoorMapService.ts |
-| MINOR | Prefer `String#replaceAll()` over `String#replace()`. | frontend/conuwalks/src/indoors/services/IndoorMapService.ts |
+| MINOR | 
+'any' overrides all other types in this union type. | src/components/AdditionalInfoPopup.tsx |
+| MINOR | Unexpected negated condition. | src/components/RoutePolyline.tsx |
+| MINOR | This assertion is unnecessary since it does not change the type of the expression. | src/components/RoutePolyline.tsx |
+
+**(Only the 3 first issues are shown)**
 
 
 ## Security Review
