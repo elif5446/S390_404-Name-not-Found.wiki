@@ -14,8 +14,7 @@
 ### Code Smell Details
 | Severity | Message | File |
 |---|---|---|
-| MINOR | 
-'any' overrides all other types in this union type. | src/components/AdditionalInfoPopup.tsx |
+| MINOR | 'any' overrides all other types in this union type. | src/components/AdditionalInfoPopup.tsx |
 | MINOR | Unexpected negated condition. | src/components/RoutePolyline.tsx |
 | MINOR | This assertion is unnecessary since it does not change the type of the expression. | src/components/RoutePolyline.tsx |
 
