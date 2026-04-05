@@ -1,9 +1,9 @@
 # Code Coverage Report
-Last updated: `2026-04-04 16:52`
+Last updated: `2026-04-05 15:05`
 
 | File | % Stmts | % Branch | % Funcs | % Lines |
 | :--- | :--- | :--- | :--- | :--- |
-| **All files** | **94.66%** | **87.65%** | **93.82%** | **95.13%** |
+| **All files** | **94.67%** | **87.65%** | **93.83%** | **95.14%** |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/Auth/AuthFlow.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/Auth/GoogleCalendarAuthFlow.ts|100%|100%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/_tests_/mock/mockCalendarData.ts|100%|100%|100%|100% |
@@ -37,7 +37,7 @@ Last updated: `2026-04-04 16:52`
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/ScheduleView.tsx|98.18%|95.55%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/SegmentedToggle.tsx|85.71%|68.18%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/StatusGradient.tsx|100%|50%|100%|100% |
-| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/TimeSelectorModal.tsx|97.43%|86.27%|90%|97.22% |
+| /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/TimeSelectorModal.tsx|97.46%|86.27%|90%|97.26% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UpcomingClassBanner.tsx|99.04%|70.23%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UserProfileContent.tsx|100%|94.64%|100%|100% |
 | /home/runner/work/S390_404-Name-not-Found/S390_404-Name-not-Found/frontend/conuwalks/src/components/UserProfileHeader.tsx|100%|100%|100%|100% |
